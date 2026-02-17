@@ -69,5 +69,3 @@ Sinta-se à vontade para abrir uma *issue* ou enviar um *pull request*.
 
 Este projeto é de caráter educacional e foi desenvolvido como parte do **Projeto Integrador do curso de Engenharia de Software**.
 * Ajustar para **nível iniciante total**
-* Criar um **README mais técnico**, se o professor exigir
-# stunning-funicular
